@@ -1156,13 +1156,12 @@ p {
   text-wrap: pretty;
 }
 .ai-hint--section{
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
   padding: 10px 20px 0;
-  text-align: right;
-}
-@media (max-width: 600px){
-  .ai-hint--section{ text-align: left; }
+  box-sizing: border-box;
+  text-align: center;
 }
 
 /* Footer-Hinweis KI-Bilder */
@@ -1172,3 +1171,5 @@ p {
   opacity: 0.6;
   text-wrap: pretty;
 }
+
+.nowrap{ white-space: nowrap; }
