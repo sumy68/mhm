@@ -1145,3 +1145,7 @@ p {
   pointer-events: none;
 }
 .ai-note--hero{ right: 14px; bottom: 12px; }
+@media (min-width: 901px){
+  /* Hero ist hier 100dvh hoch und beginnt unter der Navigation */
+  .ai-note--hero{ bottom: calc(var(--nav-h) + 12px); }
+}
