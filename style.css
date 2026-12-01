@@ -1173,3 +1173,7 @@ p {
 }
 
 .nowrap{ white-space: nowrap; }
+
+/* Buttons in Karten immer bündig */
+.card.service .card-body{ flex: 1; }
+.card.service .card-cta{ margin-top: auto; padding-top: clamp(8px, 1.8vw, 12px); }
