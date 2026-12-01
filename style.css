@@ -1144,8 +1144,31 @@ p {
   white-space: nowrap;
   pointer-events: none;
 }
-.ai-note--hero{ right: 14px; bottom: 12px; }
-@media (min-width: 901px){
-  /* Hero ist hier 100dvh hoch und beginnt unter der Navigation */
-  .ai-note--hero{ bottom: calc(var(--nav-h) + 12px); }
+
+/* Dezente Textzeile unter KI-Bildern */
+.ai-hint{
+  margin: 0;
+  padding: 10px clamp(16px, 3vw, 22px) 0;
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: rgba(255,255,255,.6);
+  text-wrap: pretty;
+}
+.ai-hint--section{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px 0;
+  text-align: right;
+}
+@media (max-width: 600px){
+  .ai-hint--section{ text-align: left; }
+}
+
+/* Footer-Hinweis KI-Bilder */
+.footer-inner .footer-ai-note{
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.6;
+  text-wrap: pretty;
 }
