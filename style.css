@@ -1140,8 +1140,20 @@ p {
   font-weight: 400;
   letter-spacing: .01em;
   color: rgba(255,255,255,.85);
-  text-shadow: 0 1px 2px rgba(0,0,0,.6);
+  text-shadow: 0 1px 3px rgba(0,0,0,.6);
   white-space: nowrap;
+  pointer-events: none;
+}
+/* Weicher Verlauf aus der unteren rechten Bildecke, nur hinter dem Text */
+.ai-note::before{
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -10px;   /* bis an die Bildkante (= right-Abstand) */
+  bottom: -8px;   /* bis an die Bildkante (= bottom-Abstand) */
+  left: -56px;
+  top: -24px;
+  background: radial-gradient(ellipse 100% 100% at 100% 100%, rgba(0,0,0,.5) 0%, rgba(0,0,0,.28) 45%, rgba(0,0,0,0) 100%);
   pointer-events: none;
 }
 
